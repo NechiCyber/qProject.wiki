@@ -1,0 +1,1 @@
+## WIKI -> https://github.com/NechiCyber/qProject/wiki/qProject
